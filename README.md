@@ -4,7 +4,7 @@ API REST para controle financeiro pessoal: cadastro e autenticação de usuário
 
 ![CI](https://github.com/V1tinhoo/financas-api/actions/workflows/ci.yml/badge.svg)
 
-**Deploy:** _[adicione o link do Render/Railway aqui]_
+**Deploy:** https://financas-api-jemi.onrender.com ([`/health`](https://financas-api-jemi.onrender.com/health)) — plano gratuito do Render; a primeira requisição após inatividade pode levar ~50s.
 
 ## Stack
 
